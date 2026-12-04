@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#170d20">
+  <title>Happy Birthday Urvashi Ji ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="romantic-bg" aria-hidden="true">
+    <span>♥</span><span>✦</span><span>♡</span><span>✧</span><span>♥</span>
+    <span>✦</span><span>♡</span><span>♥</span><span>✧</span><span>♡</span>
+  </div>
+
+  <section id="welcome" class="screen welcome-screen">
+    <div class="welcome-glow">✦</div>
+    <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+    <h1>Hanji Madam,<br>neeche click kijiye ❤️</h1>
+    <p class="subline">Aapke liye ek chhota sa surprise hai...</p>
+    <button id="welcomeBtn" class="pink-button">CLICK HERE ✨</button>
+  </section>
+
+  <section id="heartStage" class="screen heart-screen hidden">
+    <h1 class="heart-title">Happy Birthday Urvashi Ji ❤️</h1>
+    <canvas id="heartCanvas"></canvas>
+    <p id="heartHint" class="stage-hint">A little heart, made just for you</p>
+    <button id="heartNext" class="pink-button hidden">NEXT SURPRISE ✨</button>
+  </section>
+
+  <section id="specialStage" class="screen special-screen hidden">
+    <div class="special-star">✧</div>
+    <p class="eyebrow">JUST FOR YOU</p>
+    <h1>Your next surprise<br>is waiting...</h1>
+    <button id="specialBtn" class="pink-button">SPECIAL SURPRISE 💗</button>
+  </section>
+
+  <canvas id="scene" aria-label="Animated colorful portrait reveal"></canvas>
+  <div id="terminal" class="terminal" aria-hidden="true">
+    <div class="terminal-title">A LITTLE MAGIC IS HAPPENING...</div>
+    <pre id="terminalText"></pre>
+  </div>
+  <div id="caption" class="caption">A SPECIAL SURPRISE, MADE JUST FOR YOU ❤️</div>
+  <button id="lastSurprise" class="pink-button last-button hidden">LAST SURPRISE 💌</button>
+  <div id="error" class="error" role="status"></div>
+
+  <section id="letterModal" class="letter-modal hidden" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <div class="letter-card">
+      <div class="letter-heart">♡</div>
+      <p class="eyebrow">A NOTE FROM THE HEART</p>
+      <h2 id="letterTitle">For Urvashi Ji</h2>
+      <div id="letterText" class="letter-text">
+        Your special birthday note will appear here. Send me your final note and I’ll place it here exactly as you want.
+      </div>
+      <button id="closeLetter" class="pink-button">CLOSE ❤️</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
